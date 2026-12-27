@@ -154,4 +154,4 @@ bash ./Tools/Build-Plugin.sh \
 
 ## 许可证
 
-MIT License。Copyright (c) 2026 黄小宇。详见 [LICENSE](LICENSE)。Unreal Engine 和第三方依赖仍遵守各自许可证。
+MITNC License。Copyright (c) 2026 黄小宇。详见 [LICENSE](LICENSE)。Unreal Engine 和第三方依赖仍遵守各自许可证。
