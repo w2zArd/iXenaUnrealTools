@@ -5,7 +5,7 @@
 iXenaUnrealTools 是面向 Unreal Engine 5 C++ 开发的工具集，由 **VSCode 扩展**和可选的 **Unreal Editor 通讯插件**组成。支持工程构建、Live Coding、模块与描述文件编辑、创建 C++ 类、编辑器命令和运行监测。
 
 - **作者**：黄小宇
-- **许可证**：MIT
+- **许可证**：MITNC
 - **源码仓库**：[w2zArd/iXenaUnrealTools](https://github.com/w2zArd/iXenaUnrealTools)
 - **扩展 ID**：`ixena-unreal-tools.ixena-unreal-tools-vscode`
 - **平台**：VSCode 扩展支持相应桌面环境；部分 Windows 集成功能仅限 Windows。UE 通讯插件提供 Windows、macOS、Linux 源码，实际编译需使用对应平台的 UE 工具链。
